@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Recipe page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .content {
+      background: lightgray;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Mobile override */
+    @media (max-width: 480px) {
+      .content {
+        background: lightcoral;  /* overrides lightblue */
+        max-width: 90%;          /* overrides 600px */
+      }
+    }
+
+    table {
+      text-align: left;
+      border-collapse: collapse; /* prevents double borders */
+      width: 60%;
+      margin: 20px auto;
+    }
+    tr {
+      border-bottom: 1px solid;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px 20px;  /* top/bottom = 12px, left/right = 20px */
+      text-align: left;
+    }
+    .young-serif {
+      font-family: "Young Serif", serif;
+      font-weight: 400;
+      font-style: normal;
+    }
+    .outfit-400 {
+      font-family: "Outfit", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: 400;
+      font-style: normal;
+    }
+    .outfit-600 {
+      font-family: "Outfit", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: 600;
+      font-style: normal;
+    }
+    .outfit-700 {
+      font-family: "Outfit", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: 700;
+      font-style: normal;
+    }
+  </style>
+</head>
+<body class="content">
+
+  <img src="./assets/images/image-omelette.jpeg" alt="Omelette" style="width: 100%; height: auto;">
+
+  <h1 class="young-serif">Simple Omelette Recipe</h1>
+
+  <div class="outfit-400" style="font-size: 20px; text-align: left;">An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked 
+    to perfection, optionally filled with your choice of cheese, vegetables, or meats.</div>
+
+  <div style="padding-left: 20px; margin: 40px 0;">
+    <div style="font-size: 30px; text-align: left; color: hsl(332, 51%, 32%);">Preparation time</div>
+    <ul class="outfit-400">
+      <li> 
+        <div class="outfit-700" style="font-weight: bold;">Total:</div> Approximately 10 minutes
+      </li>
+      <li> 
+        <div class="outfit-700" style="font-weight: bold;">Preparation:</div> 5 minutes
+      </li>
+      <li> 
+        <div class="outfit-700" style="font-weight: bold;">Cooking:</div> 5 minutes
+      </li>
+    </ul>
+  </div>
+
+  <div style="border-bottom: 1px solid; margin: 20px 0;">
+    <div class="young-serif" style="font-size: 30px; text-align: left; color: hsl(14, 45%, 36%);">Ingredients</div>
+    <ul class="outfit-400">
+      <li>2-3 large eggs</li>
+      <li>Salt, to taste</li>
+      <li>Pepper, to taste</li>
+      <li>1 tablespoon of butter or oil</li>
+      <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+    </ul>
+  </div>
+ 
+
+  <div style="border-bottom: 1px solid; margin: 20px 0;">
+    <div class="young-serif" style="font-size: 30px; text-align: left; color: hsl(14, 45%, 36%);">Instructions</div>
+    <ol class="outfit-400">
+      <li><div class="outfit-600" style="font-weight: bold;">Beat the eggs:</div> In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture.</li>
+      <li><div class="outfit-600" style="font-weight: bold;">Heat the pan:</div> Place a non-stick frying pan over medium heat and add butter or oil.</li>
+      <li><div class="outfit-600" style="font-weight: bold;">Cook the omelette:</div> Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.</li>
+      <li><div class="outfit-600" style="font-weight: bold;">Add fillings (optional):</div> When the eggs begin to set at the edges but are still slightly runny in the middle, sprinkle your chosen fillings over one half of the omelette.</li>
+      <li><div class="outfit-600" style="font-weight: bold;">Fold and serve:</div> As the omelette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.</li>
+      <li><div class="outfit-600" style="font-weight: bold;">Enjoy:</div> Serve hot, with additional salt and pepper if needed.</li>
+    </ol>
+  </div>
+
+
+  <div class="outfit-400" style="border-bottom: 1px solid; margin: 20px 0;">
+    <div class="young-serif" style="font-size: 30px; text-align: left; color: hsl(14, 45%, 36%);">Nutrition</div>
+    <div>The table below shows nutritional values per serving without the additional fillings.</div>
+    <table>
+      <tr><th>Calories</th><td class="outfit-700" style="color: hsl(14, 45%, 36%);">0g</td></tr>
+      <tr><th>Carbs</th><td class="outfit-700" style="color: hsl(14, 45%, 36%);">0g</td></tr>
+      <tr><th>Protein</th><td class="outfit-700" style="color: hsl(14, 45%, 36%);">20g</td></tr>
+      <tr><th>Fat</th><td class="outfit-700" style="color: hsl(14, 45%, 36%);">22g</td></tr>
+    </table>
+  </div>
+
+
+  <div style="font-size: 20px; text-align: left;">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+</html>
